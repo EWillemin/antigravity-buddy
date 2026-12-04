@@ -1,0 +1,44 @@
+{
+  "antigravity-buddy": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "./bin/antigravity-buddy-hook",
+        "timeout": 3
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "./bin/antigravity-buddy-hook",
+        "timeout": 3
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "./bin/antigravity-buddy-hook",
+            "timeout": 3
+          }
+        ]
+      }
+    ],
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "./bin/antigravity-buddy-hook",
+        "timeout": 3
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "./bin/antigravity-buddy-hook",
+        "timeout": 3
+      }
+    ]
+  }
+}
